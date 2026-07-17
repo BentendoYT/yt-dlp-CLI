@@ -1,0 +1,7 @@
+C:\Users\Ben\source\repos\C#\.NET Framework 4.8\yt-dlp CLI\yt-dlp CLI\bin\Debug\yt-dlp CLI.exe.config
+C:\Users\Ben\source\repos\C#\.NET Framework 4.8\yt-dlp CLI\yt-dlp CLI\bin\Debug\yt-dlp CLI.exe
+C:\Users\Ben\source\repos\C#\.NET Framework 4.8\yt-dlp CLI\yt-dlp CLI\bin\Debug\yt-dlp CLI.pdb
+C:\Users\Ben\source\repos\C#\.NET Framework 4.8\yt-dlp CLI\yt-dlp CLI\obj\Debug\yt-dlp CLI.csproj.AssemblyReference.cache
+C:\Users\Ben\source\repos\C#\.NET Framework 4.8\yt-dlp CLI\yt-dlp CLI\obj\Debug\yt-dlp CLI.csproj.CoreCompileInputs.cache
+C:\Users\Ben\source\repos\C#\.NET Framework 4.8\yt-dlp CLI\yt-dlp CLI\obj\Debug\yt-dlp CLI.exe
+C:\Users\Ben\source\repos\C#\.NET Framework 4.8\yt-dlp CLI\yt-dlp CLI\obj\Debug\yt-dlp CLI.pdb
